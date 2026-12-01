@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Shorts Factory</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      main {
+        max-width: 780px;
+        margin: 40px auto;
+        padding: 36px 40px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 1.75rem;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        margin-top: 28px;
+        font-size: 1.15rem;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 6px;
+      }
+      p, li {
+        color: #1e293b;
+        font-size: 0.96rem;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 0.88rem;
+        margin-bottom: 24px;
+      }
+      code {
+        background: #f1f5f9;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.88em;
+      }
+      a {
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      footer {
+        margin-top: 32px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border);
+        font-size: 0.85rem;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        Application: <strong>Shorts Factory</strong> (GozaKnows Creator Studio) &middot; Last updated: December 2, 2026
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>Shorts Factory</strong> ("the Application") accesses, uses, stores,
+        and protects information when you connect your YouTube, Instagram, or TikTok creator accounts.
+      </p>
+
+      <h2>1. Information We Access via OAuth</h2>
+      <p>The Application requests only the minimum OAuth permissions required to publish videos and read your own channel performance:</p>
+      <ul>
+        <li>
+          <strong>YouTube (Google OAuth):</strong> Channel profile metadata (channel ID, title, handle, thumbnail),
+          video upload permission (<code>youtube.upload</code>), read-only channel metadata (<code>youtube.readonly</code>),
+          and read-only channel video performance metrics (<code>yt-analytics.readonly</code> — views, average view
+          duration, average view percentage, likes, comments, shares) used to optimize future topics and hooks.
+        </li>
+        <li>
+          <strong>Instagram (Meta OAuth):</strong> Instagram Business account ID, username, linked Facebook Page name,
+          and Reels publishing permissions to cross-post rendered videos.
+        </li>
+        <li>
+          <strong>TikTok (TikTok OAuth):</strong> Account display name / open ID and Content Posting API upload
+          permissions (<code>video.upload</code>) to send rendered videos to your TikTok inbox/drafts.
+        </li>
+      </ul>
+
+      <h2>2. How Data Is Used</h2>
+      <ul>
+        <li>To upload and schedule videos you create or approve to your connected YouTube, Instagram, and TikTok accounts.</li>
+        <li>To sync your YouTube Shorts analytics metrics locally so the Application can rank hook patterns and improve future topic suggestions.</li>
+        <li>We do <strong>not</strong> sell, rent, trade, or share your personal data or OAuth tokens with third parties, advertisers, or data brokers.</li>
+        <li>The Application's use and transfer of information received from Google APIs adheres to the
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+          including the Limited Use requirements.
+        </li>
+      </ul>
+
+      <h2>3. Local Storage &amp; Security</h2>
+      <p>
+        All OAuth access/refresh tokens, channel profiles, analytics snapshots, scripts, and rendered media files are
+        stored exclusively on the operator's private local machine or private self-hosted instance (in server-side
+        <code>data/secrets/</code> and <code>data/jobs/</code> directories). Secrets and tokens are never exposed to the
+        browser client, never logged, and never committed to source control.
+      </p>
+
+      <h2>4. Third-Party Services</h2>
+      <p>Depending on your Settings configuration, the Application may send video topic prompts or media queries to:</p>
+      <ul>
+        <li>Local AI services (Ollama, Kokoro TTS) running on your own machine — no external data leaves your device.</li>
+        <li>Google Gemini API (for script/topic generation fallback), Pexels API, and Wikimedia Commons (for stock media search).</li>
+        <li>YouTube Data &amp; Analytics APIs, Meta Graph API, and TikTok Open API (only when uploading or syncing connected accounts).</li>
+      </ul>
+
+      <h2>5. Data Retention, Revocation &amp; Deletion</h2>
+      <p>You can revoke access and delete stored credentials at any time:</p>
+      <ul>
+        <li><strong>In-App:</strong> Open <em>Settings</em> in Shorts Factory and click <strong>Disconnect</strong> for YouTube, Instagram, or TikTok. This immediately deletes the stored local OAuth token.</li>
+        <li><strong>Google / YouTube:</strong> Revoke access via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+        <li><strong>Meta / Instagram:</strong> Remove the app under Facebook &amp; Instagram Business Integrations settings.</li>
+        <li><strong>TikTok:</strong> Revoke access under TikTok Settings &rarr; Security &amp; Permissions &rarr; Manage App Permissions.</li>
+      </ul>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy inquiries or data deletion requests, please contact the operator of GozaKnows / Shorts Factory via
+        the official channel contact details on YouTube (<strong>@GozaKnows</strong>).
+      </p>
+
+      <footer>
+        <span>&copy; 2026 Shorts Factory &middot; GozaKnows</span>
+        <span><a href="/terms">Terms of Service</a></span>
+      </footer>
+    </main>
+  </body>
+</html>
